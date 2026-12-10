@@ -1,20 +1,4 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# SceneStream AI
+Turn one story and an optional image into four downloadable scenes. The old Veo Gemini API preview was retired; the current engine is Gemini Omni Flash. This browser-only personal tool uses an API key you enter in the tab, never one embedded in the build. The prompts and optional image are sent to Google. Generation requires a key with supported API access and billing.
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/drive/1Lhs2h4fkWF7kuIeZNuMDUJ2LhpH40f_f
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Node.js 22: `npm ci`, then `npm run dev`. Publish `dist/` by running `npm run build` or use the GitHub Pages workflow.

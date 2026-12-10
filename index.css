@@ -240,3 +240,8 @@ img#img {
     padding: 1.5rem;
   }
 }
+
+#api-key { display:block; width:100%; box-sizing:border-box; padding:.75rem; margin:.5rem 0; border:1px solid #64748b; border-radius:.5rem; background:#111827; color:white; }
+#scene-container article { min-width:0; }
+#scene-container article video { width:100%; }
+#scene-container article p { line-height:1.5; overflow-wrap:anywhere; }
